@@ -1,0 +1,151 @@
+.experience-section {
+  width: 100%;
+  padding: 45px 5%;
+  background: #0f172a;
+  color: #f8fafc;
+  box-sizing: border-box;
+}
+
+.experience-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.experience-title {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 7px;
+}
+
+.experience-subtitle {
+  text-align: center;
+  color: #94a3b8;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  max-width: 650px;
+  margin: 0 auto 30px;
+}
+
+/* Timeline */
+.experience-timeline {
+  position: relative;
+  padding-left: 25px;
+  border-left: 2px solid rgba(103, 116, 246, 0.45);
+}
+
+/* Experience card */
+.experience-card {
+  position: relative;
+  margin-bottom: 20px;
+  padding: 18px;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+.experience-card:last-child {
+  margin-bottom: 0;
+}
+
+.experience-card:hover {
+  border-color: #6774f6;
+  transform: translateX(3px);
+}
+
+/* Timeline marker */
+.experience-marker {
+  position: absolute;
+  left: -33px;
+  top: 23px;
+  width: 13px;
+  height: 13px;
+  background: #6774f6;
+  border: 3px solid #0f172a;
+  border-radius: 50%;
+}
+
+/* Header */
+.experience-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.experience-header h3 {
+  font-size: 1rem;
+  font-weight: 650;
+  color: #fff;
+  margin: 0 0 4px;
+}
+
+.experience-type {
+  color: #c4b5fd;
+  font-size: 0.8rem;
+  margin: 0;
+}
+
+.experience-period {
+  color: #a5b4fc;
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+  padding: 5px 9px;
+  background: rgba(103, 116, 246, 0.12);
+  border-radius: 5px;
+}
+
+.experience-organization {
+  color: #94a3b8;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin: 10px 0;
+}
+
+/* Responsibilities */
+.experience-responsibilities {
+  padding-left: 18px;
+  margin: 0;
+}
+
+.experience-responsibilities li {
+  color: #cbd5e1;
+  font-size: 0.82rem;
+  line-height: 1.6;
+  margin-bottom: 4px;
+}
+
+.experience-responsibilities li::marker {
+  color: #6774f6;
+}
+
+/* Tablet and mobile */
+@media (max-width: 650px) {
+  .experience-section {
+    padding: 35px 5%;
+  }
+
+  .experience-title {
+    font-size: 1.55rem;
+  }
+
+  .experience-card {
+    padding: 14px;
+  }
+
+  .experience-header {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .experience-period {
+    white-space: normal;
+  }
+
+  .experience-responsibilities li {
+    font-size: 0.78rem;
+  }
+}
