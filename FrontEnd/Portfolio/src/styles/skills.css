@@ -1,7 +1,7 @@
 .skills-section {
   width: 100%;
-  padding: 35px 5%;
-  background: #0f172a;
+  padding: 30px 5%;
+    background: #0b1120;
   color: #f8fafc;
   box-sizing: border-box;
 }
@@ -61,7 +61,7 @@
 }
 
 .skill-item {
-  min-height: 35px;
+  min-height: 30px;
   padding: 7px 3px;
   display: flex;
   flex-direction: column;
@@ -81,8 +81,8 @@
 }
 
 .skill-item img {
-  width: 27px;
-  height: 27px;
+  width: 20px;
+  height: 20px;
   object-fit: contain;
 }
 
@@ -95,8 +95,8 @@
 }
 
 .skill-logo-placeholder {
-  width: 27px;
-  height: 27px;
+  width: 20px;
+  height: 20px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -153,8 +153,8 @@
   }
 
   .skill-item img {
-    width: 24px;
-    height: 24px;
+    width: 20px;
+    height: 20px;
   }
 
   .skill-item span {

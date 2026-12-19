@@ -5,13 +5,12 @@ const Navbar = () => {
     <nav className="navbar">
 
         <ul>
-            <li>Home</li>
             <li>About</li>
             <li>Skills</li>
             <li>Experience</li>
             <li>Projects</li>
 
-            <li>Education</li>
+            <li>Education & Certifications</li>
             <li>Contacts</li>
         </ul>
       
