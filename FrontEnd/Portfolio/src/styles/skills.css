@@ -12,16 +12,16 @@
 }
 
 .skills-title {
-  text-align: center;
+  /* text-align: center; */
   font-size: 1.7rem;
-  margin: 0 0 5px;
+  /* margin: 0 0 5px; */
   color: #fff;
 }
 
 .skills-subtitle {
-  text-align: center;
+  /* text-align: center; */
   font-size: 1rem;
-  margin: 0 auto 20px;
+  /* margin: 0 auto 20px; */
   line-height: 1.4;
   max-width: 600px;
 }

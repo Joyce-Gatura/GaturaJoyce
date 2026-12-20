@@ -1,0 +1,252 @@
+
+
+/* Education section */
+.education-section {
+    width: 100%;
+    padding: 65px ;
+    background: #0b1120;
+    color: #f8fafc;
+}
+
+/* Main container */
+.education-container {
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+/* Section heading */
+.education-heading {
+    margin-bottom: 30px;
+}
+
+.section-label {
+    display: block;
+    color: #60a5fa;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.education-heading h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: -1px;
+}
+
+.heading-line {
+    width: 50px;
+    height: 3px;
+    background: #3b82f6;
+    border-radius: 5px;
+    margin: 12px 0;
+}
+
+.education-heading > p {
+    color: #94a3b8;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+/* Education card */
+.education-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+    padding: 28px;
+    background: #111c2e;
+    border: 1px solid #26364d;
+    border-radius: 12px;
+    transition: border-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.education-card:hover {
+    border-color: #3b82f6;
+    transform: translateY(-3px);
+}
+
+/* Education icon */
+.education-icon {
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(59, 130, 246, 0.12);
+    border-radius: 10px;
+}
+
+.education-icon span {
+    font-size: 1.5rem;
+}
+
+/* Education details */
+.education-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.education-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 13px;
+}
+
+.education-date {
+    color: #94a3b8;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.education-status {
+    color: #86efac;
+    background: rgba(34, 197, 94, 0.1);
+    border: 1px solid rgba(34, 197, 94, 0.2);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.72rem;
+    font-weight: 600;
+}
+
+.education-details h3 {
+    color: #f8fafc;
+    font-size: 1.2rem;
+    line-height: 1.5;
+    font-weight: 600;
+    margin: 0 0 9px;
+}
+
+.education-details h4 {
+    color: #60a5fa;
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 0 0 5px;
+}
+
+.education-location {
+    color: #94a3b8;
+    font-size: 0.85rem;
+    margin: 0;
+}
+
+/* Divider */
+.education-divider {
+    height: 1px;
+    background: #26364d;
+    margin: 20px 0;
+}
+
+/* Academic achievement */
+.education-achievement {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.achievement-label {
+    color: #94a3b8;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+}
+
+.education-achievement p {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0;
+}
+
+.education-achievement strong {
+    color: #f8fafc;
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.education-achievement p span {
+    color: #60a5fa;
+    font-size: 0.9rem;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .education-section {
+        padding: 55px 6%;
+    }
+
+    .education-card {
+        padding: 24px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 650px) {
+    .education-section {
+        padding: 45px 6%;
+    }
+
+    .education-heading h2 {
+        font-size: 1.8rem;
+    }
+
+    .education-card {
+        gap: 14px;
+        padding: 18px;
+    }
+
+    .education-icon {
+        width: 42px;
+        height: 42px;
+    }
+
+    .education-icon span {
+        font-size: 1.2rem;
+    }
+
+    .education-top {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .education-details h3 {
+        font-size: 1rem;
+    }
+
+    .education-details h4 {
+        font-size: 0.9rem;
+    }
+
+    .education-date {
+        font-size: 0.78rem;
+    }
+}
+
+/* Very small phones */
+@media (max-width: 380px) {
+    .education-section {
+        padding: 40px 5%;
+    }
+
+    .education-card {
+        padding: 14px;
+        gap: 10px;
+    }
+
+    .education-icon {
+        width: 36px;
+        height: 36px;
+    }
+
+    .education-achievement p {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 3px;
+    }
+}

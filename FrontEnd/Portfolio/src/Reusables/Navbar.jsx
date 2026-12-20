@@ -10,7 +10,8 @@ const Navbar = () => {
             <li>Experience</li>
             <li>Projects</li>
 
-            <li>Education & Certifications</li>
+            <li>Education</li>
+            <li>Trainings & Certificates</li>
             <li>Contacts</li>
         </ul>
       

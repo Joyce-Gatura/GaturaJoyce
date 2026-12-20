@@ -7,13 +7,13 @@ const experiences = [
     organization: "ICT Authority | DeKUT",
     period: "January 2026 – Present",
     responsibilities: [
-      "Contribute to software development projects, data handling, management, and collaborative Git-based team development.",
-      "Support the maintenance and continuous improvement of ERP (Microsoft Dynamics 365 Business Central).",
-      "Gather, analyse, and document user requirements.",
+      "Contribute to software development & continuous testing, Database Management, management, Data processing and migration",
+      "Contribute to ERP(Business Central 365) maintenance, progress tracking  and continuous improvements.",
+      "Gather, analyse, and document user requirements,ensuring user satisfaction.",
       "Contribute to institutional website redevelopment, content management, and website updates.",
-      "Provide IT end-user support to staff and students through walk-ins, emails, and telephone calls.",
-      "Participate in university technical meetings, site visits, minute-taking, and report writing.",
-      "Explore emerging technologies, including Web3, as part of continuous professional development.",
+      "Provide IT end-user support to staff and students through walk-ins, emails, and telephone calls across the departments facilitating ease of learning and working.",
+      "Contribute to university technical meetings, site visiting to the partnered organizations and institutions, minute-taking, and report writing.",
+      "Explore emerging technologies, including Web3, AI and Cyberops as part of continuous professional development.",
     ],
   },
   {
@@ -43,6 +43,9 @@ const Experience = () => {
     <section className="experience-section" id="experience">
       <div className="experience-container">
         <h2 className="experience-title">Professional Experience</h2>
+          <div className="heading-line"></div>
+
+        
 
         <p className="experience-subtitle">
           My practical experience, professional contributions, and
