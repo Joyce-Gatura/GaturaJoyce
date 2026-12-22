@@ -1,5 +1,5 @@
 
-import Home from './Home'
+import Home from './About'
 import Navbar from '../Reusables/Navbar'
 import Skills from './Skills'
 import Experience from './Experience'

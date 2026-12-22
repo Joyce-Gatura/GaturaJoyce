@@ -30,14 +30,21 @@
   padding: 22px 0;
 }
 
-.navbar ul li {
+.navbar ul li  {
   position: relative;
   color: #cbd5e1;
-  font-size: 18px;
-  font-weight: 400;
   letter-spacing: 0.3px;
   cursor: pointer;
+  /* transition: color 0.3s ease; */
+  text-decoration: none;
+}
+.navbar ul li a {
+  color: #cbd5e1;
+  text-decoration: none;font-size: 17px;
+  font-weight: 400;
   transition: color 0.3s ease;
+
+
 }
 
 /* Hover effect */
