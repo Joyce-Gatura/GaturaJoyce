@@ -2,6 +2,43 @@
 import { useState } from 'react';
 import '../styles/certificates.css';
 
+// ==========================================
+// CERTIFYING INSTITUTIONS
+// ==========================================
+
+const institutions = [
+   {
+    name: 'Laikipia University',
+    logo: '/laikipia2.png'
+  },
+  {
+    name: 'ICT Authority',
+    logo: '/ictalogo.png'
+  },
+  {
+    name: 'DeKUT',
+    logo: '/dekut.png'
+  },
+  {
+    name: 'Cisco',
+    logo: '/cisco.jpeg'
+  },
+  {
+    name: 'Huawei',
+    logo: '/huawei.jpeg'
+  },
+  {
+    name: 'Teach2Give',
+    logo: '/teach2give.jpeg'
+  },
+
+  {
+    name: 'The Hashgraph Association',
+    logo: '/tha.jpeg'
+  },
+ 
+];
+
 const certifications = [
   {
     title: 'Software Development and AI',
@@ -73,11 +110,38 @@ const Certifications = () => {
 
           <div className="heading-line"></div>
 
+
+                  {/* CERTIFYING INSTITUTIONS LOGO SLIDER */}
+<div className="institutions-slider">
+
+  <div className="institutions-track">
+
+    {[...institutions, ...institutions].map((institution, index) => (
+      <div
+        className="institution-logo"
+        key={`${institution.name}-${index}`}
+      >
+        <img
+          src={institution.logo}
+          alt={`${institution.name} logo`}
+          loading="lazy"
+        />
+      </div>
+    ))}
+
+  </div>
+
+</div>
+
+
           <p>
             Professional training and certifications reflecting
             my commitment to continuous learning and technical growth.
           </p>
         </div>
+
+
+
 
         <div className="certifications-content">
           <ul className="certifications-list">

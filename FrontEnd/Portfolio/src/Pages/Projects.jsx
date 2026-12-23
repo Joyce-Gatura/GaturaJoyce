@@ -50,6 +50,17 @@ const apps = [
     status: 'In Progress',
     link: 'https://taskade-v1-9160dk0ej-joyce-gaturas-projects.vercel.app/',
     featured: false
+  },
+    {
+    id: 'weatherapp',
+    title: 'Weather App',
+    category: 'JavaScript',
+    image: '/weather.png',
+    description:
+      'A weather application that provides real-time weather information and forecasts for various locations, helping users plan their activities accordingly.',
+    status: 'In Progress',
+    link: 'https://weather-app-sigma-lyart-16.vercel.app/',
+    featured: false
   }
 ];
 
@@ -58,6 +69,15 @@ const apps = [
 // ==========================================
 
 const miniApps = [
+
+    {
+    id: 'weather',
+    title: 'Weather App',
+    category: 'JavaScript',
+    image: '/weather.png',
+    link: 'https://weather-app-sigma-lyart-16.vercel.app/',
+    featured: false
+  },
  
 
   {
@@ -81,15 +101,9 @@ const miniApps = [
 
 
   },
+  
 
-   {
-    id: 'google-mini-app',
-    title: 'Google Mini App',
-    category: 'HTML',
-    image: '/gminiapp.png',
-    link: '',
-    featured: false
-  },
+
 
 
 
@@ -98,7 +112,7 @@ const miniApps = [
     title: 'Redux Filter Books',
     category: 'React Redux',
     image: '/reduxfilterbooks.png',
-    link: '',
+    link: 'https://reactprojects-ebon.vercel.app/',
     featured: false
   },
 
@@ -107,7 +121,7 @@ const miniApps = [
     title: 'Available color',
     category: 'React',
     image: '/shoeproducts.png',
-    link: '',
+    link: 'https://reactprojects-ebon.vercel.app/',
     featured: false
   },
 
@@ -116,7 +130,7 @@ const miniApps = [
     title: 'Emergency& Triage',
     category: '.NET Core',
     image: '/emergency.png',
-    link: '',
+    link: 'https://github.com/Joyce-Gatura/Mwai-Kibaki-Prototype',
     featured: false
 
   },
@@ -147,6 +161,14 @@ const miniApps = [
     featured: false
 
   },
+     {
+    id: 'google-mini-app',
+    title: 'Google Mini App',
+    category: 'HTML',
+    image: '/gminiapp.png',
+    link: '',
+    featured: false
+  },
 
 
 
@@ -157,7 +179,7 @@ const miniApps = [
     title: 'Product Filter',
     category: 'React',
     image: '/productfilter.png',
-    link: '',
+    link: 'https://reactprojects-ebon.vercel.app/',
     featured: false
   },
   
@@ -269,12 +291,25 @@ const ProjectCard = ({ project }) => {
 // MAIN PROJECTS COMPONENT
 // ==========================================
 
+
 const Projects = () => {
   const [activeTab, setActiveTab] = useState('apps');
+  const [showAll, setShowAll] = useState(false);
 
-  // Select only the projects belonging to the active tab.
+  // Select projects according to the active tab
   const currentProjects =
     activeTab === 'apps' ? apps : miniApps;
+
+  // Display first 6 projects or all projects
+  const visibleProjects = showAll
+    ? currentProjects
+    : currentProjects.slice(0, 6);
+
+  // Switch tabs and reset View More
+  const handleTabChange = (tab) => {
+    setActiveTab(tab);
+    setShowAll(false);
+  };
 
   return (
     <section className="projects-section" id="projects">
@@ -295,7 +330,7 @@ const Projects = () => {
             className={`project-tab ${
               activeTab === 'apps' ? 'active' : ''
             }`}
-            onClick={() => setActiveTab('apps')}
+            onClick={() => handleTabChange('apps')}
             aria-pressed={activeTab === 'apps'}
           >
             Apps <span>{apps.length}</span>
@@ -306,7 +341,7 @@ const Projects = () => {
             className={`project-tab ${
               activeTab === 'miniapps' ? 'active' : ''
             }`}
-            onClick={() => setActiveTab('miniapps')}
+            onClick={() => handleTabChange('miniapps')}
             aria-pressed={activeTab === 'miniapps'}
           >
             Mini Apps <span>{miniApps.length}</span>
@@ -317,17 +352,37 @@ const Projects = () => {
         {/* Projects Grid */}
         {currentProjects.length > 0 ? (
 
-          <div
-            className="projects-grid"
-            key={activeTab}
-          >
-            {currentProjects.map((project) => (
-              <ProjectCard
-                key={project.id}
-                project={project}
-              />
-            ))}
-          </div>
+          <>
+            <div
+              className="projects-grid"
+              key={activeTab}
+            >
+              {visibleProjects.map((project) => (
+                <ProjectCard
+                  key={project.id}
+                  project={project}
+                />
+              ))}
+            </div>
+
+            {/* View More / View Less */}
+            {currentProjects.length > 6 && (
+              <div className="view-more-container">
+                <button
+                  type="button"
+                  className="view-more-btn"
+                  onClick={() => setShowAll(!showAll)}
+                >
+                  {showAll ? 'View Less' : 'View More'}
+
+                  <span className={showAll ? 'arrow-up' : 'arrow-down'}>
+                    {showAll ? '↑' : '↓'}
+                  </span>
+                </button>
+              </div>
+            )}
+
+          </>
 
         ) : (
 

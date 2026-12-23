@@ -235,3 +235,113 @@
   border-color: #1d4ed8;
   transform: translateY(-2px);
 }
+
+
+
+/* =====================================
+   INSTITUTION LOGO SLIDER
+===================================== */
+
+.institutions-slider {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    margin: 20px 0 35px;
+    padding: 20px 0;
+
+    /* Soft fading edges */
+    -webkit-mask-image: linear-gradient(
+        to right,
+        transparent,
+        black 8%,
+        black 92%,
+        transparent
+    );
+
+    mask-image: linear-gradient(
+        to right,
+        transparent,
+        black 8%,
+        black 92%,
+        transparent
+    );
+}
+
+.institutions-track {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    width: max-content;
+
+    animation: slideInstitutions 30s linear infinite;
+}
+
+/* Pause movement when hovered */
+.institutions-slider:hover .institutions-track {
+    animation-play-state: paused;
+}
+
+/* Individual logo container */
+.institution-logo {
+    width: 150px;
+    height: 75px;
+    flex-shrink: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 10px;
+
+    transition: transform 0.3s ease;
+}
+
+/* Institution logos */
+.institution-logo img {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+
+    object-fit: contain;
+
+    /* opacity: 0.9; */
+
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.institution-logo:hover {
+    transform: scale(1.12);
+}
+
+.institution-logo:hover img {
+    filter: grayscale(0%);
+    opacity: 1;
+}
+
+/* Continuous horizontal movement */
+@keyframes slideInstitutions {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+
+    .institutions-track {
+        gap: 40px;
+        animation-duration: 25s;
+    }
+
+    .institution-logo {
+        width: 105px;
+        height: 65px;
+    }
+
+}

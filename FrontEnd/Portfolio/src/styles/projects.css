@@ -38,7 +38,7 @@
 .projects-heading h2 {
   margin: 0 0 12px;
   color: #f8fafc;
-  font-size: clamp(28px, 4vw, 38px);
+  font-size: clamp(28px, 4vw, 30px);
   font-weight: 700;
   line-height: 1.2;
 }
@@ -306,7 +306,7 @@
   align-items: center;
   gap: 6px;
   color: #60a5fa;
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 600;
   text-decoration: none;
   transition: color 0.3s ease;
