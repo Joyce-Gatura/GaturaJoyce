@@ -47,7 +47,7 @@ const Home = () => {
 <div className="hero-actions">
 
   <div className="home-buttons">
-    <a href="/Joyce_Gatura_Resume.pdf" className="primary-btn">
+    <a href="#projects" className="primary-btn">
       View Projects
       <FaArrowRight />
     </a>
