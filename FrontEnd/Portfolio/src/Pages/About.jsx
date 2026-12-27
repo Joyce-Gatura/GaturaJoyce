@@ -25,7 +25,7 @@ const Home = () => {
             </p>
 
             <h1>
-              Joyce <span>Gatura</span>
+              <span>Joyce Wambui Gatura</span>
             </h1>
 
             <div className="hero-role">
@@ -40,7 +40,7 @@ const Home = () => {
             </p>
 
             <p className="hero-description">
-              I am Passionate about Software Development,AI and Computer Networks.
+              I am Passionate about Software Development,AI and Computer Networks. Open to opportunities and collaborations.
             </p>
 
            {/* Actions and social links on the same row */}

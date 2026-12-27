@@ -273,7 +273,7 @@
     gap: 30px;
     width: max-content;
 
-    animation: slideInstitutions 30s linear infinite;
+    animation: slideInstitutions  30s linear infinite;
 }
 
 /* Pause movement when hovered */

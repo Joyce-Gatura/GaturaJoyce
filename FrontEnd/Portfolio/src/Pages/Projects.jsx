@@ -54,7 +54,7 @@ const apps = [
     {
     id: 'weatherapp',
     title: 'Weather App',
-    category: 'JavaScript',
+    category: 'Weather Forecasting',
     image: '/weather.png',
     description:
       'A weather application that provides real-time weather information and forecasts for various locations, helping users plan their activities accordingly.',
