@@ -53,8 +53,8 @@ const Home = () => {
     </a>
 
     <a
-      href="/Joyce_Gatura_Resume.pdf"
-      download="Joyce_Gatura_Resume.pdf"
+      href="/Joyce_Gatura_Resume .pdf"
+      download="Joyce_Gatura_Resume .pdf"
       className="secondary-btn"
     >
       <FaDownload />
